@@ -1,30 +1,121 @@
 # Auth Dashboard Task
 
-React authentication & dashboard application built as part of the Ariana Labs front-end interview process.
+This project is a React authentication dashboard built as part of a front-end technical assessment.
 
-## Tech Stack
+It includes Login, Register, and a protected Dashboard page integrated with a backend API.
 
-- React
+---
+
+## 🚀 Tech Stack
+
+- React (Vite)
 - React Router
+- React Query
 - Axios
 - Tailwind CSS
+- React Hook Form
+- Zod Validation
+- React Toastify
 
-## Setup
+---
+
+## ✨ Features
+
+### Authentication
+
+- User Login
+- User Registration
+- JWT Token handling
+- Refresh token interceptor
+- Logout functionality
+
+### Protected Routing
+
+- Dashboard accessible only to authenticated users
+- Automatic redirect to Login if unauthorized
+
+### Profile Bootstrap
+
+- Fetches user profile on app load
+- Loading gate while authenticating
+
+### Form Validation
+
+- Schema validation with Zod
+- Error messages
+- API error handling
+
+### UX Enhancements
+
+- Loading states
+- Disabled submit while pending
+- Toast notifications
+
+---
+
+## 📂 Project Structure
+
+```
+
+src/
+├─ api/
+├─ components/
+│ └─ ui/
+├─ context/
+├─ hooks/
+├─ pages/
+├─ routes/
+├─ schemas/
+└─ utils/
+
+```
+
+---
+
+## ⚙️ Setup & Run
 
 ```bash
-git clone https://github.com/arashghafouri/auth-dashboard-task.git
+git clone https://github.com/arashghh/auth-dashboard-task.git
+
 cd auth-dashboard-task
+
 npm install
+
 npm run dev
 ```
 
-## Features
+---
 
-- Login / Register
-- Protected Dashboard Route
-- Token-based Authentication
-- Axios Refresh Token Flow
+## 🔑 Environment Variables
 
-## Notes
+Create a `.env` file:
 
-API baseURL is configurable via `.env.example`.
+```
+VITE_API_BASE_URL=https://mock.arianalabs.io
+```
+
+---
+
+## 📌 Assumptions
+
+- API follows the provided Swagger documentation
+- JWT authentication with refresh tokens
+- Profile endpoint: `/user/profile/`
+
+---
+
+## 🧠 Challenges
+
+- Handling token refresh
+- Protecting routes during profile bootstrap
+- Managing async auth state
+
+---
+
+## 👨‍💻 Author
+
+Arash Ghafouri
+
+```
+
+```

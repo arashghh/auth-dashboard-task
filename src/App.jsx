@@ -1,11 +1,13 @@
-import "./App.css";
+import { useAuth } from "./hooks/useAuth";
+import Spinner from "./components/ui/Spinner";
+import AppRoutes from "./routes";
 
-function App() {
-  return (
-    <div className="text-red-500">
-      <h1>Hello World</h1>
-    </div>
-  );
+export default function App() {
+  const { loading } = useAuth();
+
+  if (loading) {
+    return <Spinner fullScreen />;
+  }
+
+  return <AppRoutes />;
 }
-
-export default App;
